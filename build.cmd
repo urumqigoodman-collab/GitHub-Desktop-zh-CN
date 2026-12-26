@@ -22,7 +22,7 @@ rem Include only release files. Do not zip the working directory.
 "%ps%" -NoProfile -NonInteractive -Command ^
   "$ErrorActionPreference='Stop';" ^
   "[void][Reflection.Assembly]::Load('System.IO.Compression.FileSystem, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089');" ^
-  "$files=@('DesktopZh.cs','patch.json','LICENSE','LICENSE-desktop.txt')+[IO.Directory]::GetFiles('package','*.cmd')+[IO.Directory]::GetFiles('package','*.txt');" ^
+  "$files=@('DesktopZh.cs','patch.json','LICENSE','docs\LICENSE-desktop.txt')+[IO.Directory]::GetFiles('package','*.cmd')+[IO.Directory]::GetFiles('package','*.txt');" ^
   "if($files.Count -ne 8){throw 'Unexpected package files'};" ^
   "$out='dist\GitHubDesktop-4.0.1-zh-CN.zip'; $tmp=$out+'.'+[Guid]::NewGuid().ToString('N')+'.tmp';" ^
   "$zip=[IO.Compression.ZipFile]::Open($tmp,'Create');" ^

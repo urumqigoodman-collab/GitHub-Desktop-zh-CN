@@ -1,15 +1,15 @@
+<h1 align="center">🌏 GitHub Desktop 简体中文补丁</h1>
+
 <p align="center">
-  <img src="docs/banner.svg" width="100%" alt="GitHub Desktop 4.0.1 简体中文补丁 · Windows x64 · MIT 开源">
+  <kbd>🖥️ Windows x64</kbd>　<kbd>📌 4.0.1</kbd>　<kbd>🛡️ 离线安装</kbd>　<kbd>📜 MIT</kbd>
 </p>
 
 <p align="center">
-  <strong>给 GitHub Desktop 换上简体中文界面。</strong><br>
-  双击安装 · 自动备份 · 随时还原英文
+  <strong>3,203 处中文界面文本，保留原有快捷键。</strong><br>
+  双击汉化　·　自动备份　·　一键还原
 </p>
 
-<p align="center">
-  <a href="https://github.com/urumqigoodman-collab/GitHub-Desktop-zh-CN/releases/download/v4.0.1-zh.1/GitHubDesktop-4.0.1-zh-CN.zip"><img src="docs/download.svg" width="265" alt="下载简体中文补丁 ZIP"></a>
-</p>
+<h3 align="center">📥 <a href="https://github.com/urumqigoodman-collab/GitHub-Desktop-zh-CN/releases/download/v4.0.1-zh.1/GitHubDesktop-4.0.1-zh-CN.zip">下载简体中文补丁 ZIP</a>　<code>61.9 KB</code></h3>
 
 <p align="center">
   <a href="https://github.com/urumqigoodman-collab/GitHub-Desktop-zh-CN/releases/tag/v4.0.1-zh.1">📦 版本详情</a>　·　
@@ -120,6 +120,6 @@ Get-FileHash .\GitHubDesktop-4.0.1-zh-CN.zip -Algorithm SHA256
 
 ## 📜 开源许可与致谢
 
-本项目采用 [MIT 许可](LICENSE)。GitHub Desktop 由 [desktop/desktop](https://github.com/desktop/desktop) 开发，界面原文沿用[上游许可](LICENSE-desktop.txt)。
+本项目采用 [MIT 许可](LICENSE)。GitHub Desktop 由 [desktop/desktop](https://github.com/desktop/desktop) 开发，界面原文沿用[上游许可](docs/LICENSE-desktop.txt)。
 
 感谢 [Johnserf-Seed 的简体中文语言包](https://github.com/Johnserf-Seed/GitHub-Desktop-Chinese-Language-Pack) 提供翻译词典基础（[词典许可](package/LICENSE-dictionary.txt)），以及 [zetaloop/desktop](https://github.com/zetaloop/desktop) 提供的社区汉化参考。发行包仅包含补丁及配套文件，需另行安装 GitHub Desktop。
