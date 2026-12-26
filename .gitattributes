@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.cs -text
+package/*.txt text eol=crlf
+package/LICENSE-dictionary.txt text eol=lf
+patch.json -text
+*.png binary
+*.zip binary

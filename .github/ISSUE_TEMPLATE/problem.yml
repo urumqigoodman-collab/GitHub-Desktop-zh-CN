@@ -1,0 +1,28 @@
+name: "🛠️ 安装、还原或界面问题"
+description: "报告补丁报错、乱码或按钮异常。"
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: "请勿上传完整日志、私人仓库、令牌或备份文件。贴出错误提示前请遮住个人信息。"
+  - type: input
+    id: environment
+    attributes:
+      label: 系统、GitHub Desktop 版本与补丁版本
+      placeholder: Windows 11 x64 / 4.0.1 / v4.0.1-zh.1
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请注明此前是否安装过其他汉化包。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期结果和实际情况
+      description: 如果有报错，请提供已去除个人信息的关键提示。
+    validations:
+      required: true

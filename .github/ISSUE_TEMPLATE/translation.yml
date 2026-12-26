@@ -1,0 +1,24 @@
+name: "🌏 漏译或用词建议"
+description: "指出一处需要改进的界面文字。"
+title: "[译文] "
+body:
+  - type: markdown
+    attributes:
+      value: "议题公开可见。截图请遮住账号、仓库名、路径和令牌。"
+  - type: input
+    id: location
+    attributes:
+      label: 在哪个窗口或菜单？
+      placeholder: 例如「分支 → 合并到当前分支」
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: 现在显示的文字
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: 建议译法及理由（可选）

@@ -1,0 +1,13 @@
+/dist/
+/node_modules/
+*.exe
+*.pdb
+*.zip
+*.tmp
+*.log
+*.bak
+*.js
+*.js.map
+.env*
+.DS_Store
+Thumbs.db

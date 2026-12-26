@@ -1,0 +1,31 @@
+﻿GitHub Desktop 简体中文补丁  |  4.0.1 · Windows x64
+非官方离线工具，无需管理员权限、Node.js 或 Python。
+
+一键使用
+请把 ZIP 完整解压到本地文件夹。等 GitHub Desktop 中的操作结束后，双击“一键汉化.cmd”。
+恢复英文界面时，双击同一文件夹中的“一键还原.cmd”。
+操作会正常关闭并重启 GitHub Desktop。已处于目标状态时不会重复写入。
+工具为本地编译，未做代码签名。如系统拦截，请勿关闭防护或绕过校验。
+
+适用范围
+只支持当前用户默认目录下的 GitHub Desktop 4.0.1 Windows x64。
+安装路径为 %LOCALAPPDATA%\GitHubDesktop\app-4.0.1
+原件备份在 %LOCALAPPDATA%\GitHubDesktop-ZhCN\4.0.1-x64
+请保留本机备份。转发给朋友时，只需分享完整 ZIP，工具会在对方电脑上单独备份。
+
+如检测到新版本、未知改动、原件或补丁校验不符，工具会停止。
+更新后请使用新版本专用补丁。无需卸载、降级或更改自动更新设置。
+如安装中断，请先等软件退出，再用同一补丁包还原。遇到备份异常请保留现场。
+
+工具内容
+两个 CMD 入口调用 DesktopZh.exe。附有源代码 DesktopZh.cs，patch.json 仅包含替换位置、译文和校验值。
+补丁只改 main.js、renderer.js、crash.js 中的界面文字，保留命令、快捷键及变量。
+工具不读取账户、凭据、仓库或 Git 配置。GitHub Desktop 启动后仍可照常联网。
+系统菜单、部分文件状态及动态操作名、默认提交摘要、法律条款和外部返回的内容可能仍显示英文。
+
+词典与许可
+参考并适配 Johnserf-Seed 的 zh-CN 词典（MIT），授权原文见 LICENSE-dictionary.txt。
+https://github.com/Johnserf-Seed/GitHub-Desktop-Chinese-Language-Pack
+词典 Git blob  f5d64df41a8af10d829a5bacb5ec974797d552b9
+GitHub Desktop 原项目  https://github.com/desktop/desktop
+本包不含 GitHub Desktop 安装程序、用户信息或本机原文件。

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="302" height="52" viewBox="0 0 302 52" role="img" aria-label="下载简体中文补丁 ZIP">
+  <rect width="302" height="52" rx="12" fill="#1a7f37"/>
+  <g fill="none" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M33 14v15m-7-6 7 7 7-7M22 30v5q0 2 2 2h18q2 0 2-2v-5"/>
+  </g>
+  <text x="59" y="33" font-size="19" fill="white" font-family="Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="600">下载简体中文补丁</text>
+  <rect x="230" y="11" width="55" height="30" rx="7" fill="#0d6029"/>
+  <text x="257.5" y="32" font-size="17" font-family="Segoe UI,Arial,sans-serif" font-weight="bold" fill="white" text-anchor="middle">ZIP</text>
+</svg>
